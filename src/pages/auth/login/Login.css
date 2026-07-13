@@ -1,34 +1,49 @@
+/* Reset */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: Poppins, sans-serif;
+  font-family: "Poppins", sans-serif;
 }
 
+/* Main Container */
 .login-container {
   display: flex;
   min-height: 100vh;
+  /* Prevent horizontal scrolling on all screen sizes */
+  overflow-x: hidden;
 }
 
-/* LEFT */
+/* ================= LEFT SECTION ================= */
 
 .login-left {
   flex: 1;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  /* Responsive padding: 50px tablet, 80px desktop */
+  padding: clamp(40px, 8vw, 80px);
   background: linear-gradient(135deg, #1e3a8a, #2563eb);
   color: white;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 60px;
 }
 
 .overlay {
-  max-width: 480px;
+  position: relative;
+  z-index: 2;
+  max-width: 500px;
+  /* Allow overlay to shrink on smaller screens */
+  width: 100%;
 }
 
 .brand {
-  font-size: 48px;
-  margin-bottom: 40px;
+  /* Responsive font: 32px mobile to 48px desktop */
+  font-size: clamp(32px, 8vw, 48px);
+  font-weight: 700;
+  /* Responsive margin: 20px to 30px */
+  margin-bottom: clamp(20px, 5vw, 30px);
+  letter-spacing: -0.5px;
 }
 
 .brand span {
@@ -36,34 +51,273 @@
 }
 
 .overlay h2 {
-  font-size: 52px;
+  /* Responsive font: 28px mobile to 52px desktop */
+  font-size: clamp(28px, 6vw, 52px);
   line-height: 1.2;
+  /* Responsive margin: 16px to 20px */
+  margin-bottom: clamp(16px, 4vw, 20px);
 }
 
 .overlay p {
-  margin-top: 25px;
-  font-size: 18px;
+  /* Responsive font: 14px mobile to 18px desktop */
+  font-size: clamp(14px, 3.5vw, 18px);
   line-height: 1.8;
   opacity: 0.9;
 }
 
-/* RIGHT */
+/* Illustration */
+
+.login-illustration {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 75%;
+  max-width: 650px;
+  height: auto;
+  opacity: 0.95;
+  pointer-events: none;
+  /* Ensure image doesn't overflow container */
+  object-fit: contain;
+}
+
+/* ================= RIGHT SECTION ================= */
 
 .login-right {
   flex: 1;
-  background: #f8fafc;
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 40px;
+  /* Responsive padding: 20px mobile to 40px desktop */
+  padding: clamp(20px, 5vw, 40px);
+  background: linear-gradient(to right, #f8fafc, #eef4ff);
+  /* Allow scrolling for small screens if needed */
+  min-height: 100vh;
+  overflow-y: auto;
 }
 
 .welcome {
-  font-size: 34px;
-  margin-bottom: 10px;
+  /* Responsive font: 28px mobile to 42px desktop */
+  font-size: clamp(28px, 6vw, 42px);
+  font-weight: 700;
+  color: #1e293b;
+  /* Responsive margin: 8px to 10px */
+  margin-bottom: clamp(8px, 2vw, 10px);
 }
 
 .subtitle {
   color: #64748b;
-  margin-bottom: 30px;
+  /* Responsive margin: 20px to 30px */
+  margin-bottom: clamp(20px, 4vw, 30px);
+  line-height: 1.6;
+  /* Responsive font: 14px to 16px */
+  font-size: clamp(14px, 3.5vw, 16px);
+}
+
+/* ================= FORM ================= */
+
+.form-group {
+  /* Responsive margin: 16px to 20px */
+  margin-bottom: clamp(16px, 4vw, 20px);
+}
+
+.form-group label {
+  display: block;
+  /* Responsive margin: 6px to 8px */
+  margin-bottom: clamp(6px, 1.5vw, 8px);
+  font-weight: 600;
+  color: #334155;
+  /* Responsive font: 13px to 14px */
+  font-size: clamp(13px, 3.5vw, 14px);
+}
+
+/* ================= ROLE BUTTONS ================= */
+
+.role-selection {
+  display: flex;
+  /* Responsive gap: 10px to 12px */
+  gap: clamp(10px, 2vw, 12px);
+  /* Responsive margin: 20px to 25px */
+  margin: clamp(20px, 4vw, 25px) 0;
+}
+
+.role-btn {
+  flex: 1;
+  /* Responsive padding: 10px to 12px */
+  padding: clamp(10px, 2vw, 12px);
+  border: 2px solid #dbeafe;
+  background: white;
+  border-radius: 12px;
+  /* Responsive font: 14px to 15px */
+  font-size: clamp(14px, 3vw, 15px);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  /* Minimum height for touch targets */
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.role-btn:hover {
+  border-color: #2563eb;
+  background-color: #f0f9ff;
+}
+
+.role-btn.active {
+  background: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}
+
+/* ================= LINKS ================= */
+
+.login-links {
+  text-align: center;
+  /* Responsive margin: 16px to 20px */
+  margin-top: clamp(16px, 4vw, 20px);
+}
+
+.login-links a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+  /* Responsive font: 12px to 14px */
+  font-size: clamp(12px, 3.5vw, 14px);
+  transition: color 0.2s ease;
+}
+
+.login-links a:hover {
+  text-decoration: underline;
+  color: #1d4ed8;
+}
+
+.login-links p {
+  /* Responsive margin: 12px */
+  margin-top: clamp(12px, 3vw, 12px);
+  color: #64748b;
+  /* Responsive font: 12px to 14px */
+  font-size: clamp(12px, 3.5vw, 14px);
+}
+
+.remember-forgot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* Responsive margin: 16px to 18px */
+  margin: clamp(16px, 3vw, 18px) 0;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #475569;
+  /* Responsive font: 12px to 14px */
+  font-size: clamp(12px, 3.5vw, 14px);
+}
+
+.remember input {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.remember-forgot a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+  /* Responsive font: 12px to 14px */
+  font-size: clamp(12px, 3.5vw, 14px);
+  transition: color 0.2s ease;
+}
+
+.remember-forgot a:hover {
+  text-decoration: underline;
+  color: #1d4ed8;
+}
+
+/* ================= TABLET BREAKPOINT (768px+) ================= */
+
+@media (max-width: 768px) {
+  .login-container {
+    flex-direction: column;
+  }
+
+  .login-left {
+    min-height: 300px;
+    justify-content: center;
+    text-align: center;
+    padding: clamp(40px, 6vw, 50px);
+  }
+
+  .overlay {
+    max-width: 100%;
+  }
+
+  .login-illustration {
+    width: 60%;
+    right: 50%;
+    transform: translateX(50%);
+    opacity: 0.25;
+  }
+
+  .login-right {
+    min-height: auto;
+    padding: clamp(20px, 5vw, 30px);
+  }
+
+  .remember-forgot {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* ================= MOBILE BREAKPOINT (max-width: 576px) ================= */
+
+@media (max-width: 576px) {
+  .login-container {
+    min-height: auto;
+  }
+
+  .login-left {
+    min-height: 250px;
+    padding: clamp(30px, 5vw, 40px);
+  }
+
+  .brand {
+    font-size: clamp(28px, 7vw, 36px);
+  }
+
+  .overlay h2 {
+    font-size: clamp(24px, 5vw, 32px);
+  }
+
+  .overlay p {
+    font-size: clamp(13px, 3vw, 15px);
+  }
+
+  .welcome {
+    font-size: clamp(24px, 5vw, 32px);
+  }
+
+  .role-selection {
+    flex-direction: column;
+    margin: clamp(18px, 3vw, 25px) 0;
+  }
+
+  .role-btn {
+    width: 100%;
+  }
+
+  .remember-forgot {
+    flex-direction: column;
+    margin: clamp(14px, 2vw, 16px) 0;
+  }
+
+  .login-right {
+    min-height: 100vh;
+  }
 }

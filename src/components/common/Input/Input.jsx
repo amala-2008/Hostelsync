@@ -1,3 +1,4 @@
+import { useState } from "react";
 import "./Input.css";
 
 function Input({
@@ -7,18 +8,32 @@ function Input({
   onChange,
   name,
 }) {
+  const [showPassword, setShowPassword] = useState(false);
+
+  const isPassword = type === "password";
+
   return (
-    <input
-      className="input-field"
-      type={type}
-      placeholder={placeholder}
-      value={value}
-      onChange={onChange}
-      name={name}
-    />
+    <div className="input-container">
+      <input
+        className="input-field"
+        type={isPassword && showPassword ? "text" : type}
+        placeholder={placeholder}
+        value={value}
+        onChange={onChange}
+        name={name}
+      />
+
+      {isPassword && (
+        <button
+          type="button"
+          className="toggle-password"
+          onClick={() => setShowPassword(!showPassword)}
+        >
+          {showPassword ? "🙈" : "👁️"}
+        </button>
+      )}
+    </div>
   );
 }
-
-export default Input;
 
 export default Input;
