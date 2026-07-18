@@ -1,0 +1,403 @@
+/* ===========================
+   PAGE
+=========================== */
+
+.profile-page {
+
+  padding: 30px;
+
+  background: #f8fafc;
+
+  min-height: calc(100vh - 80px);
+
+}
+
+
+/* ===========================
+   HEADER
+=========================== */
+
+.page-header {
+
+  margin-bottom: 30px;
+
+}
+
+
+.page-header h1 {
+
+  font-size: 34px;
+
+  color: #1e293b;
+
+  margin-bottom: 8px;
+
+}
+
+
+.page-header p {
+
+  color: #64748b;
+
+  font-size: 16px;
+
+}
+
+
+
+/* ===========================
+   PROFILE CARD
+=========================== */
+
+
+.profile-card {
+
+  background: white;
+
+  border-radius: 20px;
+
+  padding: 35px;
+
+  max-width: 900px;
+
+  margin: auto;
+
+  box-shadow:
+  0 10px 30px rgba(15,23,42,0.08);
+
+  border: 1px solid #e2e8f0;
+
+}
+
+
+
+/* ===========================
+   PROFILE TOP
+=========================== */
+
+
+.profile-top {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 25px;
+
+  padding-bottom: 30px;
+
+  border-bottom: 1px solid #e2e8f0;
+
+}
+
+
+
+.profile-image {
+
+  width: 130px;
+
+  height: 130px;
+
+  border-radius: 50%;
+
+  object-fit: cover;
+
+  border: 4px solid #2563eb;
+
+}
+
+
+
+.profile-top h2 {
+
+  font-size: 28px;
+
+  color: #1e293b;
+
+  margin-bottom: 8px;
+
+}
+
+
+
+.profile-top p {
+
+  color: #64748b;
+
+  margin-bottom: 10px;
+
+}
+
+
+
+.profile-top span {
+
+  background: #dbeafe;
+
+  color: #2563eb;
+
+  padding: 6px 15px;
+
+  border-radius: 20px;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+}
+
+
+
+/* ===========================
+   DETAILS
+=========================== */
+
+
+.details-grid {
+
+  display: grid;
+
+  grid-template-columns: repeat(2,1fr);
+
+  gap: 20px;
+
+  margin-top: 30px;
+
+}
+
+
+
+.detail-box {
+
+  background: #f8fafc;
+
+  padding: 18px;
+
+  border-radius: 14px;
+
+}
+
+
+
+.detail-box label {
+
+  display: block;
+
+  color: #64748b;
+
+  font-size: 14px;
+
+  margin-bottom: 8px;
+
+}
+
+
+
+.detail-box strong {
+
+  color: #1e293b;
+
+  font-size: 16px;
+
+}
+
+
+
+.detail-box input {
+
+  width: 100%;
+
+  padding: 10px;
+
+  border-radius: 8px;
+
+  border: 1px solid #cbd5e1;
+
+  outline: none;
+
+  font-size: 15px;
+
+}
+
+
+
+.detail-box input:focus {
+
+  border-color: #2563eb;
+
+}
+
+
+
+/* ===========================
+   BUTTON
+=========================== */
+
+
+.edit-btn {
+
+  margin-top: 30px;
+
+  width: 100%;
+
+  padding: 14px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: #2563eb;
+
+  color: white;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: .3s;
+
+}
+
+
+
+.edit-btn:hover {
+
+  background: #1d4ed8;
+
+}
+
+
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+
+@media(max-width:768px){
+
+
+  .profile-page {
+
+    padding: 20px;
+
+  }
+
+
+  .profile-top {
+
+    flex-direction: column;
+
+    text-align: center;
+
+  }
+
+
+  .details-grid {
+
+    grid-template-columns: 1fr;
+
+  }
+
+
+  .page-header h1 {
+
+    font-size: 28px;
+
+  }
+
+
+}
+
+
+
+@media(max-width:480px){
+
+
+  .profile-page {
+
+    padding: 15px;
+
+  }
+
+
+  .profile-card {
+
+    padding: 20px;
+
+  }
+
+
+  .profile-image {
+
+  width:130px;
+
+  height:130px;
+
+  border-radius:50%;
+
+  object-fit:cover;
+
+  object-position:center;
+
+  border:4px solid #2563eb;
+
+}
+
+
+  .profile-top h2 {
+
+    font-size: 22px;
+
+  }
+
+
+}
+.image-upload {
+
+  display:flex;
+
+  flex-direction:column;
+
+  align-items:center;
+
+  gap:12px;
+
+}
+
+
+
+.upload-btn {
+
+  background:#2563eb;
+
+  color:white;
+
+  padding:8px 16px;
+
+  border-radius:8px;
+
+  cursor:pointer;
+
+  font-size:14px;
+
+  font-weight:600;
+
+}
+
+
+
+.upload-btn:hover {
+
+  background:#1d4ed8;
+
+}
+
+
+
+.upload-btn input {
+
+  display:none;
+
+}

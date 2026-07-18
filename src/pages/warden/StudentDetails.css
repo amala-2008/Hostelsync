@@ -1,0 +1,171 @@
+.student-details {
+  padding: 30px;
+  min-height: 100vh;
+  background: #f8fafc;
+}
+
+/* Header */
+
+.student-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.student-header h1 {
+  font-size: 30px;
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+.student-header p {
+  color: #64748b;
+}
+
+/* Search */
+
+.student-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  padding: 14px 18px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.student-search svg {
+  color: #64748b;
+  font-size: 18px;
+}
+
+.student-search input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 15px;
+}
+
+/* Table */
+
+.student-table {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.student-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.student-table thead {
+  background: #2563eb;
+  color: white;
+}
+
+.student-table th {
+  padding: 18px;
+  text-align: left;
+  font-weight: 600;
+}
+
+.student-table td {
+  padding: 18px;
+  border-bottom: 1px solid #e2e8f0;
+  color: #334155;
+}
+
+.student-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.student-table strong {
+  color: #1e293b;
+}
+
+.student-table small {
+  color: #64748b;
+}
+
+/* Status */
+
+.status {
+  padding: 7px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.in-hostel {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.on-leave {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+/* Buttons */
+
+.view-btn,
+.contact-btn {
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: .3s;
+}
+
+.view-btn {
+  background: #2563eb;
+  color: white;
+  padding: 10px 14px;
+  margin-right: 8px;
+}
+
+.view-btn:hover {
+  background: #1d4ed8;
+}
+
+.contact-btn {
+  width: 40px;
+  height: 40px;
+  background: #f1f5f9;
+  color: #2563eb;
+  margin-right: 6px;
+}
+
+.contact-btn:hover {
+  background: #dbeafe;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+  .student-table{
+    overflow-x:auto;
+  }
+
+  .student-table table{
+    min-width:900px;
+  }
+
+}
+
+@media(max-width:600px){
+
+  .student-details{
+    padding:20px;
+  }
+
+  .student-header h1{
+    font-size:24px;
+  }
+
+}

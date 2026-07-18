@@ -1,0 +1,277 @@
+*{
+    box-sizing:border-box;
+}
+
+.leave-page{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+    padding:10px 0 30px;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.leave-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.leave-header h1{
+    margin:0;
+    color:#111827;
+    font-size:32px;
+}
+
+.leave-header p{
+    margin-top:8px;
+    color:#6b7280;
+}
+
+/* ===========================
+   SEARCH
+=========================== */
+
+.search-box{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    background:#fff;
+    border:1px solid #d1d5db;
+    border-radius:50px;
+    padding:12px 18px;
+    width:350px;
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+}
+
+.search-box svg{
+    color:#059669;
+    font-size:18px;
+}
+
+.search-box input{
+    flex:1;
+    border:none;
+    outline:none;
+    font-size:15px;
+}
+
+/* ===========================
+   TABLE
+=========================== */
+
+.leave-table{
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 15px 35px rgba(15,23,42,.08);
+    border:1px solid #e5e7eb;
+}
+
+.table-head{
+    display:grid;
+    grid-template-columns:
+    2fr
+    2fr
+    1.4fr
+    1fr
+    1.4fr;
+
+    background:#059669;
+    color:white;
+    padding:18px 20px;
+    font-weight:600;
+}
+
+.table-row{
+    display:grid;
+    grid-template-columns:
+    2fr
+    2fr
+    1.4fr
+    1fr
+    1.4fr;
+
+    align-items:center;
+
+    padding:18px 20px;
+
+    border-bottom:1px solid #e5e7eb;
+
+    transition:.3s;
+}
+
+.table-row:hover{
+
+    background:#f0fdf4;
+
+}
+/* ===========================
+   STUDENT INFO
+=========================== */
+
+.student-info h3{
+    margin:0;
+    font-size:16px;
+    color:#111827;
+}
+
+.student-info p{
+    margin:5px 0 0;
+    color:#6b7280;
+    font-size:13px;
+}
+
+.table-row strong{
+    color:#111827;
+}
+
+.table-row small{
+    color:#6b7280;
+}
+
+/* ===========================
+   STATUS BADGES
+=========================== */
+
+.status{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:8px 16px;
+    border-radius:999px;
+    font-size:13px;
+    font-weight:700;
+}
+
+.status.pending{
+    background:#fef3c7;
+    color:#b45309;
+}
+
+.status.approved{
+    background:#dcfce7;
+    color:#15803d;
+}
+
+.status.rejected{
+    background:#fee2e2;
+    color:#dc2626;
+}
+
+/* ===========================
+   ACTION BUTTONS
+=========================== */
+
+.action-buttons{
+    display:flex;
+    gap:10px;
+    align-items:center;
+}
+
+.action-buttons button{
+    width:40px;
+    height:40px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:18px;
+    transition:.3s;
+}
+
+.view-btn{
+    background:#dbeafe;
+    color:#2563eb;
+}
+
+.view-btn:hover{
+    background:#2563eb;
+    color:#fff;
+}
+
+.approve-btn{
+    background:#dcfce7;
+    color:#16a34a;
+}
+
+.approve-btn:hover{
+    background:#16a34a;
+    color:#fff;
+}
+
+.reject-btn{
+    background:#fee2e2;
+    color:#dc2626;
+}
+
+.reject-btn:hover{
+    background:#dc2626;
+    color:#fff;
+}
+
+.comment-btn{
+    background:#ede9fe;
+    color:#7c3aed;
+}
+
+.comment-btn:hover{
+    background:#7c3aed;
+    color:#fff;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:1000px){
+
+    .table-head{
+        display:none;
+    }
+
+    .table-row{
+        grid-template-columns:1fr;
+        gap:12px;
+        padding:20px;
+    }
+
+    .action-buttons{
+        margin-top:10px;
+        flex-wrap:wrap;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .leave-header{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .search-box{
+        width:100%;
+    }
+
+}
+
+@media(max-width:480px){
+
+    .leave-header h1{
+        font-size:26px;
+    }
+
+    .action-buttons button{
+        width:36px;
+        height:36px;
+        font-size:16px;
+    }
+
+}
