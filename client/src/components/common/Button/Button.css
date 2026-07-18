@@ -1,0 +1,29 @@
+.primary-button {
+  width: 100%;
+  /* Responsive height: 48px on mobile to 52px on desktop */
+  height: clamp(48px, 5vw, 52px);
+  /* Responsive padding that scales with viewport */
+  padding: 0 clamp(16px, 3vw, 18px);
+  border: none;
+  border-radius: 12px;
+  background-color: #2563eb;
+  color: white;
+  /* Responsive font: 15px mobile to 17px desktop */
+  font-size: clamp(15px, 3.5vw, 17px);
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+  /* Ensure proper centering and text alignment */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.primary-button:hover {
+  background-color: #1d4ed8;
+}
+
+.primary-button:disabled {
+  background-color: #94a3b8;
+  cursor: not-allowed;
+}

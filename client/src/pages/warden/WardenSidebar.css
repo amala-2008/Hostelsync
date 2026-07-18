@@ -1,0 +1,106 @@
+*{
+    box-sizing:border-box;
+}
+
+.warden-sidebar{
+    width:260px;
+    height:100vh;
+    position:fixed;
+    top:0;
+    left:0;
+    background:linear-gradient(180deg,#065f46,#047857,#10b981);
+    color:#fff;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    padding:24px 18px;
+    box-shadow:8px 0 25px rgba(0,0,0,.12);
+    z-index:1000;
+}
+
+.warden-sidebar-logo{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.warden-sidebar-logo h2{
+    margin:0;
+    font-size:30px;
+    font-weight:700;
+}
+
+.warden-sidebar-logo span{
+    color:#bbf7d0;
+}
+
+.warden-sidebar-logo p{
+    margin-top:6px;
+    color:#d1fae5;
+    font-size:14px;
+}
+
+.warden-sidebar-menu{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.warden-menu-item{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    text-decoration:none;
+    color:white;
+    padding:14px 18px;
+    border-radius:14px;
+    font-size:16px;
+    transition:.3s;
+}
+
+.warden-menu-item:hover{
+    background:rgba(255,255,255,.15);
+    transform:translateX(5px);
+}
+
+.warden-menu-item.active{
+    background:white;
+    color:#047857;
+    font-weight:700;
+}
+
+.warden-sidebar-footer{
+    margin-top:20px;
+}
+
+.logout{
+    background:rgba(220,38,38,.18);
+}
+
+.logout:hover{
+    background:#dc2626;
+    color:white;
+}
+
+@media(max-width:768px){
+
+    .warden-sidebar{
+        width:80px;
+        padding:20px 10px;
+    }
+
+    .warden-sidebar-logo p,
+    .warden-sidebar-logo h2 span,
+    .warden-menu-item span{
+        display:none;
+    }
+
+    .warden-sidebar-logo h2{
+        font-size:22px;
+    }
+
+    .warden-menu-item{
+        justify-content:center;
+        padding:14px;
+    }
+
+}
